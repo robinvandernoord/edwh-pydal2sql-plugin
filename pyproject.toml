@@ -25,7 +25,7 @@ classifiers = [
   "Programming Language :: Python :: Implementation :: PyPy",
 ]
 dependencies = [
-  'invoke',
+  'ewok >= 0.5.3, < 1',
   'pydal2sql-core',
 ]
 
@@ -82,7 +82,7 @@ ignore = [
   "B027",
   # Allow boolean positional values in function calls, like `dict.get(... True)`
   "FBT001", "FBT002", "FBT003",
-  # invoke tasks write their output to stdout
+  # ewok tasks write their output to stdout
   "T201",
   # Ignore checks for possible passwords
   "S105", "S106", "S107",
